@@ -1,0 +1,9 @@
+import random
+
+list_numbers = [random.randint(1, 100) for _ in range(10)]
+sum_of_numbers = sum(list_numbers)
+average = sum_of_numbers / len(list_numbers)
+
+print(f"List of numbers: {list_numbers}")
+print(f"Sum of numbers: {sum_of_numbers}")
+print(f"Average of numbers: {average}")
